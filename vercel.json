@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://dodanati.netlify.app/$1",
+      "permanent": true
+    }
+  ]
+}
